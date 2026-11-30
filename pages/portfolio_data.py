@@ -10,12 +10,12 @@ PNG cut-outs look best because the three photos overlap each other.
 """
 
 PROFILE = {
-    "name": "Francis",
-    "full_name": "Francis G. Poliran",
+    "name": "Michelle",
+    "full_name": "Michelle Hussin",
     "title": "Portfolio",
-    "email": "francispoliran437@gmail.com",
-    "github_url": "https://github.com/renceCoding/portfolio-project.git",
-    "github_label": "github.com/renceCoding",
+    "email": "michellehussin4@gmail.com",
+    "github_url": "https://github.com/christinemaydaguia01-bit/portfolio-Hussin.git",
+    "github_label": "https://github.com/christinemaydaguia01-bit",
     "university": "Palawan State University",
     "resume_url": "",   # e.g. "/static/site/resume.pdf" once you add the file
 }
@@ -35,7 +35,7 @@ HERO = {
 }
 
 ABOUT = {
-    "heading": "Hi, I'm Francis.",
+    "heading": "Hi, I'm Hussin.",
     "paragraphs": [
         "I am a designer, proficient in Figma and Photoshop, and also skilled in video editing. "
         "In addition to my design skills, I am a passionate developer with a strong commitment to continuous learning.",
